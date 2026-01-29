@@ -14,10 +14,7 @@ Status:
 
 The SOC received an alert that an endpoint was exhibiting abnormal behavior as it triggered several detections, pointing to a potential info-stealer malware variant. As a SOC Analyst at Astley Financial, review the tcpdump_challenge.pcap packet capture and analyze its contents to complete the report below.
 
-- **Challenge File:** 
-```sh
-02_Network_Security/01_tcpdump/Challenges/tcpdump_challenge.pcap
-```
+- **Challenge File:** `02_Network_Security/01_tcpdump/Challenges/tcpdump_challenge.pcap`
 - Challenge URL: [https://challenges.malwarecube.com/#/c/bb2d4b38-3f4f-4639-8b09-ef17bb229b33](https://challenges.malwarecube.com/#/c/bb2d4b38-3f4f-4639-8b09-ef17bb229b33)
 
 ### Q1 How many total packets are in the tcpdump_challenge.pcap packet capture?
@@ -77,6 +74,7 @@ $ tcpdump -tt -r tcpdump_challenge.pcap -n tcp | grep -E "POST" --countreading f
 # tcpdump -tt -r tcpdump_challenge.pcap host 10.0.2.10 -A | grep -i 'user\|pass\|login'  | grep -v "User-Agent"
 
 $ tcpdump -tt -r tcpdump_challenge.pcap host 10.0.2.10 -A | grep -i 'password'  | grep -v "User-Agent"
+
 reading from file tcpdump_challenge.pcap, link-type EN10MB (Ethernet), snapshot length 262144
 1716994436.504430 IP 194.108.117.16.ftp > 10.0.2.10.60032: Flags [P.], seq 172:208, ack 13, win 32756, length 36: FTP: 331 Password required for 'admin'.
 .....   .@9D..P...A|..331 Password required for 'admin'.
