@@ -59,7 +59,8 @@ $ tcpdump -tt -r tcpdump_challenge.pcap -n icmp | cut -d " " -f 5 | cut -d "." -
 
 ```
 
-![[image 99.png | 500]]
+![IP ASN Number AS13335](https://github.com/0xCR0NW0L7/TCPDUMP-PCAP-Challenge-1/blob/main/img/IP%20ASN%20Number%20AS13335.png?raw=true)
+
 > AS13335
 
 ### Q4 How many HTTP POST requests were made in the packet capture?
@@ -155,14 +156,16 @@ User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/535.1 (KHTML, like Gecko) 
 User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/535.1 (KHTML, like Gecko) Ubuntu/11.04 Chromium/14.0.825.0 Chrome/14.0.825.0 Safari/535.1
 
 ```
-![[Luma_Info_Stealer.png|500]]
+![Luma Info Stealer](https://github.com/0xCR0NW0L7/TCPDUMP-PCAP-Challenge-1/blob/main/img/Luma_Info_Stealer.png?raw=true)
+
 > Lumma Info Stealer
 
 ### Q10 In defanged format, what was the full URL that the endpoint tried to connect to using the user agent identified above?
 ```bash
 $ tcpdump -tt -r tcpdump_challenge.pcap -A | grep -i "TeslaBrowser/5.5" -A 500 
 ```
-![[PCAP Challenge 1_Q10_URL.png|600]]
+![PCAP Challenge 1 Q10 URL](https://github.com/0xCR0NW0L7/TCPDUMP-PCAP-Challenge-1/blob/main/img/PCAP%20Challenge%201_Q10_URL.png?raw=true)
+
 > hxxps[://]t[.]me/+zz0192lskaaa
 
 ### Q11 [Bonus] - What is the full title of the YouTube video that the user requested?
